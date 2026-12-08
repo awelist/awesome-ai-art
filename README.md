@@ -92,6 +92,7 @@ AI art merges machine learning, creativity, and visual expression — transformi
 - **[AI Art Gallery](https://aiartonline.com/)** – Curated exhibitions of AI-generated works.
 - **[Reddit – r/AIArt](https://www.reddit.com/r/aiArt/)** – Subreddit showcasing and discussing AI-generated artwork.
 - **[Hugging Face Spaces](https://huggingface.co/spaces)** – Explore community-built generative art tools.
+- **[Kelyx AI](https://kelyxai.com/)** – Free community where creators share their AI-assisted art, comics, books, music and films, with step-by-step technique guides.
 
 ## Open Source Projects
 
