@@ -42,6 +42,9 @@ AI art merges machine learning, creativity, and visual expression — transformi
 - **[Deep Dream Generator](https://deepdreamgenerator.com/)** – Neural network visualizations and surreal artistic filters.
 - **[PaintsChainer](https://paintschainer.preferred.tech/index_en.html)** – AI auto-coloring tool for anime-style art.
 
+- **[Manye AI](https://manye.cc)** – Online novel-to-comic creation workbench with 366 original comic art styles, character consistency locking, 8-fieldstoryboarding, and single-page regeneration.
+
+
 ## Text-to-Image Models
 
 - **[Stable Diffusion](https://github.com/CompVis/stable-diffusion)** – Open-source latent text-to-image diffusion model.
