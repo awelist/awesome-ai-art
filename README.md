@@ -41,9 +41,7 @@ AI art merges machine learning, creativity, and visual expression — transformi
 - **[Artbreeder](https://www.artbreeder.com/)** – Blend and morph images collaboratively using generative networks.
 - **[Deep Dream Generator](https://deepdreamgenerator.com/)** – Neural network visualizations and surreal artistic filters.
 - **[PaintsChainer](https://paintschainer.preferred.tech/index_en.html)** – AI auto-coloring tool for anime-style art.
-
-- **[Manye AI](https://manye.cc)** – Online novel-to-comic creation workbench with 366 original comic art styles, character consistency locking, 8-fieldstoryboarding, and single-page regeneration.
-
+- **[Manye AI](https://manye.cc)** – Online novel-to-comic creation workbench with 366 original comic art styles, character consistency locking, 8-field storyboarding, and single-page regeneration.
 
 ## Text-to-Image Models
 
