@@ -92,6 +92,7 @@ AI art merges machine learning, creativity, and visual expression — transformi
 - **[AI Art Gallery](https://aiartonline.com/)** – Curated exhibitions of AI-generated works.
 - **[Reddit – r/AIArt](https://www.reddit.com/r/aiArt/)** – Subreddit showcasing and discussing AI-generated artwork.
 - **[Hugging Face Spaces](https://huggingface.co/spaces)** – Explore community-built generative art tools.
+- **[Pelican Benchmark](https://pelicanbenchmark.com/models)** – Community gallery comparing how different language models draw a pelican riding a bicycle, with static SVG drawings and animated HTML outputs plus prompts and model settings.
 
 ## Open Source Projects
 
