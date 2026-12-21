@@ -99,6 +99,7 @@ AI art merges machine learning, creativity, and visual expression — transformi
 - **[InvokeAI](https://github.com/invoke-ai/InvokeAI)** – Stable Diffusion toolkit for local art generation.
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** – Node-based GUI for Stable Diffusion workflows.
 - **[ArtLine](https://github.com/vijishmadhavan/ArtLine)** – AI project to turn photos into artistic line drawings.
+- **[Seedream MCP](https://github.com/AceDataCloud/SeedreamMCP)** – Splits a flattened illustration into ordered transparent PNG layers through the metered Seedream API, so individual parts can be edited separately.
 
 ## Related Awesome Lists
 
