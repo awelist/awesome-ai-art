@@ -52,6 +52,7 @@ AI art merges machine learning, creativity, and visual expression — transformi
 ## AI Animation & Video
 
 - **[Kaiber](https://www.kaiber.ai/)** – Text-to-video and music visualization tool for generative animation.
+- **[LobbyClip](https://www.lobbyclip.com/)** – Creates Hotel Lobby-style duo clips from two photos, with paid MP4 video exports.
 - **[Pika](https://www.pika.art/)** – AI video generation from text or image prompts.
 - **[AnimateDiff](https://github.com/guoyww/AnimateDiff)** – Animate diffusion model outputs.
 - **[Runway Gen-2](https://research.runwayml.com/gen2)** – Multi-modal AI video generation (image-to-video, text-to-video).
